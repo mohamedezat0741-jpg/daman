@@ -1,0 +1,10 @@
+ALTER TABLE perfume_sizes ADD COLUMN sprayer_cost REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_sizes ADD COLUMN cap_cost REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_sizes ADD COLUMN box_cost REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_sizes ADD COLUMN label_cost REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_production_batches_v2 ADD COLUMN packaging_cost_per_unit REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_production_batches_v2 ADD COLUMN packaging_cost_total REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_production_batches_v2 ADD COLUMN sprayer_cost_total REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_production_batches_v2 ADD COLUMN cap_cost_total REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_production_batches_v2 ADD COLUMN box_cost_total REAL NOT NULL DEFAULT 0;
+ALTER TABLE perfume_production_batches_v2 ADD COLUMN label_cost_total REAL NOT NULL DEFAULT 0;

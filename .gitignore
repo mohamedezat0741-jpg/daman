@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+electron/dist/
+release/
+out/
+*.log
+*.db
+*.sqlite
+*.sqlite3

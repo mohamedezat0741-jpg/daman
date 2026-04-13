@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+process.env.DAMAN_DATA_DIR = '/tmp/daman-test-data';
+const { SystemService } = await import('./server/services/system.service.ts');
+const service = new SystemService();
+service.ensureInitialized();
+const backup = service.createBackup('user-admin', 'manual');
+const bundle = await service.buildBackupExportBundle(service.listBackups()[0].id);
+console.log(JSON.stringify({ backup: backup.fileName, bundle: bundle.fileName, exists: fs.existsSync(bundle.filePath), size: fs.statSync(bundle.filePath).size }, null, 2));
+bundle.cleanup();

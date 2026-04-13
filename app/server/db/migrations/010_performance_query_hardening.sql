@@ -1,0 +1,11 @@
+CREATE INDEX IF NOT EXISTS idx_customers_search_name_code_phone ON customers(name, code, phone, whatsapp);
+CREATE INDEX IF NOT EXISTS idx_customers_status_type ON customers(is_active, customer_type);
+CREATE INDEX IF NOT EXISTS idx_sales_created_invoice_customer ON sales(created_at, invoice_no, customer_id, status);
+CREATE INDEX IF NOT EXISTS idx_returns_created_return_customer ON returns(created_at, return_no, customer_id, refund_method);
+CREATE INDEX IF NOT EXISTS idx_purchases_created_purchase_supplier ON purchases(created_at, purchase_no, supplier_id, status);
+CREATE INDEX IF NOT EXISTS idx_supplier_returns_created_return_supplier ON supplier_returns(created_at, return_no, supplier_id);
+CREATE INDEX IF NOT EXISTS idx_customer_ledgers_customer_created ON customer_ledgers(customer_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_supplier_ledgers_supplier_created ON supplier_ledgers(supplier_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_sale_payments_sale_method ON sale_payments(sale_id, method);
+CREATE INDEX IF NOT EXISTS idx_purchase_payments_purchase_method ON purchase_payments(purchase_id, method);
+CREATE INDEX IF NOT EXISTS idx_document_output_logs_entity_created ON document_output_logs(doc_type, entity_id, created_at);
