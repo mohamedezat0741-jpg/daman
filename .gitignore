@@ -94,3 +94,17 @@ add-test-data.py
 acc-data-verify-output.txt
 *.bak
 ed
+
+# Local development caches
+.claude/
+__pycache__/
+**/__pycache__/
+*.pyc
+tmp-*
+dirty-*.txt
+real_changes.txt
+remaining_changes.txt
+staged-backend.txt
+status.txt
+ed
+scripts/mobile-catalog/global-collector/data/
