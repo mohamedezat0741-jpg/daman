@@ -1,0 +1,233 @@
+{
+  "expansion_id": "CANONICAL_EXPANSION_BATCH_04A",
+  "base_canonical_count": 257,
+  "resulting_canonical_count": 263,
+  "row_id_prefix": "v67x04a:",
+  "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+  "evidence_reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+  "evidence_files": {
+    "csv": "DAMAN_Canonical_Expansion_Batch_04A.csv",
+    "json": "DAMAN_Canonical_Expansion_Evidence_Batch_04A.json",
+    "xlsx": "DAMAN_Canonical_Expansion_Review_Batch_04A.xlsx"
+  },
+  "approval": {
+    "authorized_by": "human_directive",
+    "note": "Human authorization is approval to review evidence; it is NOT itself Tier-1 manufacturer evidence. Provenance below points to the supplied official manufacturer evidence."
+  },
+  "governance": "Supplier claims remain Tier 3. Canonical identities are backed by supplied Tier-1 official manufacturer evidence (per-field provenance). No Dev DB writes. Display edges stay UNKNOWN_MISSING_DATA without connector/pin/pinout/flex.",
+  "add_new": [
+    {
+      "brand": "OPPO",
+      "commercial_model": "OPPO A15",
+      "model_codes": [
+        "CPH2185"
+      ],
+      "identity_only": false,
+      "geometry": {
+        "body_height_mm": 164.0,
+        "body_width_mm": 75.4,
+        "body_thickness_mm": 7.9,
+        "body_weight_g": 175,
+        "display_size_inch": 6.52,
+        "display_type": "LCD",
+        "resolution": "1600 x 720"
+      },
+      "provenance": {
+        "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+        "source_url": "https://www.oppo.com/en/smartphones/series-a/a15/specs/",
+        "source_organization": "OPPO",
+        "evidence_record_id": "EV-04A-oppo-oppo-a15",
+        "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+        "reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+        "confidence": "high"
+      },
+      "decision": "ADD_NEW",
+      "decision_reason": "Official OPPO specification page identifies OPPO A15 CPH2185 and complete physical/display specifications."
+    },
+    {
+      "brand": "OPPO",
+      "commercial_model": "OPPO A15s",
+      "model_codes": [
+        "CPH2179"
+      ],
+      "identity_only": false,
+      "geometry": {
+        "body_height_mm": 164.0,
+        "body_width_mm": 75.4,
+        "body_thickness_mm": 7.9,
+        "body_weight_g": 177,
+        "display_size_inch": 6.52,
+        "display_type": "LCD",
+        "resolution": "1600 x 720"
+      },
+      "provenance": {
+        "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+        "source_url": "https://www.oppo.com/in/smartphones/series-a/a15s/specs/",
+        "source_organization": "OPPO",
+        "evidence_record_id": "EV-04A-oppo-oppo-a15s",
+        "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+        "reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+        "confidence": "high"
+      },
+      "decision": "ADD_NEW",
+      "decision_reason": "Official OPPO specification page identifies OPPO A15s CPH2179 and complete physical/display specifications."
+    },
+    {
+      "brand": "Samsung",
+      "commercial_model": "Galaxy A12",
+      "model_codes": [
+        "SM-A125"
+      ],
+      "identity_only": false,
+      "geometry": {
+        "body_height_mm": 164.0,
+        "body_width_mm": 75.8,
+        "body_thickness_mm": 8.9,
+        "body_weight_g": 205,
+        "display_size_inch": 6.5,
+        "display_type": "PLS TFT LCD",
+        "resolution": "720 x 1600"
+      },
+      "provenance": {
+        "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+        "source_url": "https://www.samsung.com/sg/business/smartphones/galaxy-a/galaxy-a12-a125-sm-a125fzbhxsp/",
+        "source_organization": "Samsung",
+        "evidence_record_id": "EV-04A-samsung-galaxy-a12",
+        "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+        "reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+        "confidence": "high"
+      },
+      "decision": "ADD_NEW",
+      "decision_reason": "Official Samsung page identifies Galaxy A12 A125 with complete physical/display specifications."
+    },
+    {
+      "brand": "Samsung",
+      "commercial_model": "Galaxy A12 Nacho",
+      "model_codes": [
+        "SM-A127F",
+        "SM-A127M"
+      ],
+      "identity_only": false,
+      "geometry": {
+        "body_height_mm": 164.0,
+        "body_width_mm": 75.8,
+        "body_thickness_mm": 8.9,
+        "body_weight_g": 205,
+        "display_size_inch": 6.5,
+        "display_type": "PLS TFT LCD",
+        "resolution": "720 x 1600"
+      },
+      "provenance": {
+        "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+        "source_url": "https://www.samsung.com/ru/business/smartphones/galaxy-a/galaxy-a12-nacho-sm-a127fzbkser/",
+        "source_organization": "Samsung",
+        "evidence_record_id": "EV-04A-samsung-galaxy-a12-nacho",
+        "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+        "reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+        "confidence": "high"
+      },
+      "decision": "ADD_NEW",
+      "decision_reason": "Official Samsung page explicitly names Galaxy A12 Nacho and SM-A127."
+    },
+    {
+      "brand": "Samsung",
+      "commercial_model": "Galaxy A13 5G",
+      "model_codes": [
+        "SM-A136U",
+        "SM-A136U1"
+      ],
+      "identity_only": true,
+      "geometry": {
+        "body_height_mm": "",
+        "body_width_mm": "",
+        "body_thickness_mm": "",
+        "body_weight_g": "",
+        "display_size_inch": "",
+        "display_type": "",
+        "resolution": ""
+      },
+      "provenance": {
+        "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+        "source_url": "https://www.samsung.com/us/business/support/owners/product/galaxy-a13-5g-unlocked/",
+        "source_organization": "Samsung",
+        "evidence_record_id": "EV-04A-samsung-galaxy-a13-5g",
+        "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+        "reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+        "confidence": "high_identity_only"
+      },
+      "decision": "ADD_NEW_IDENTITY_ONLY",
+      "decision_reason": "Official support page proves the commercial identity and SM-A136 model family. Geometry left blank because the cited official support page does not expose full specifications."
+    },
+    {
+      "brand": "Samsung",
+      "commercial_model": "Galaxy A14 5G",
+      "model_codes": [
+        "SM-A146B",
+        "SM-A146M",
+        "SM-A146P"
+      ],
+      "identity_only": false,
+      "geometry": {
+        "body_height_mm": 167.7,
+        "body_width_mm": 78.0,
+        "body_thickness_mm": 9.1,
+        "body_weight_g": 201,
+        "display_size_inch": 6.6,
+        "display_type": "PLS LCD",
+        "resolution": "1080 x 2408"
+      },
+      "provenance": {
+        "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+        "source_url": "https://www.samsung.com/ar/smartphones/galaxy-a/galaxy-a14-5g-silver-128gb-sm-a146mzsearo/",
+        "source_organization": "Samsung",
+        "evidence_record_id": "EV-04A-samsung-galaxy-a14-5g",
+        "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+        "reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+        "confidence": "high"
+      },
+      "decision": "ADD_NEW",
+      "decision_reason": "Official Samsung page explicitly identifies Galaxy A14 5G, SM-A146 family and 5G bands."
+    }
+  ],
+  "alias_existing": [
+    {
+      "alias": "Galaxy A14 4G",
+      "canonical_target": "Samsung Galaxy A14",
+      "model_codes": [
+        "SM-A145F",
+        "SM-A145M"
+      ],
+      "provenance": {
+        "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+        "source_url": "https://www.samsung.com/africa_en/smartphones/galaxy-a/galaxy-a14-silver-128gb-sm-a145fzsgafc/",
+        "source_organization": "Samsung",
+        "evidence_record_id": "EV-04A-samsung-galaxy-a14-4g",
+        "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+        "reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+        "confidence": "high"
+      },
+      "decision": "ALIAS_EXISTING",
+      "decision_reason": "Official Samsung page identifies Galaxy A14 model SM-A145F and 4G-only network support. Treat “Galaxy A14 4G” as an alias of existing Galaxy A14."
+    },
+    {
+      "alias": "Galaxy S21 5G",
+      "canonical_target": "Samsung Galaxy S21",
+      "model_codes": [
+        "SM-G991B",
+        "SM-G991U",
+        "SM-G991U1"
+      ],
+      "provenance": {
+        "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+        "source_url": "https://www.samsung.com/ae/business/smartphones/galaxy-s/galaxy-s21-5g-g991-sm-g991bzadmea/",
+        "source_organization": "Samsung",
+        "evidence_record_id": "EV-04A-samsung-galaxy-s21-5g",
+        "evidence_batch_id": "DAMAN_CANONICAL_EXPANSION_BATCH_04A",
+        "reviewed_at": "2026-07-29T10:39:45.100058+00:00",
+        "confidence": "high"
+      },
+      "decision": "ALIAS_EXISTING",
+      "decision_reason": "Samsung markets the SM-G991 base model as Galaxy S21 5G; existing canonical Galaxy S21 should retain identity with a 5G alias."
+    }
+  ]
+}

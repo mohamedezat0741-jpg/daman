@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DAMAN V7.0 Supplier Fitment Claim",
+  "description": "A supplier/distributor fitment claim row (Tier 3 evidence). A claim is NOT proof of compatibility.",
+  "type": "object",
+  "required": ["part_type", "claimed_compatible_models"],
+  "properties": {
+    "source_id": {"type": "string"},
+    "part_type": {"type": "string"},
+    "supplier_part_number": {"type": "string"},
+    "manufacturer_part_number": {"type": "string"},
+    "manufacturer": {"type": "string"},
+    "claimed_compatible_models": {"type": ["array", "string"], "description": "one or more model strings; delimited by ; , / | or 'and'"},
+    "part_height_mm": {"type": ["number", "string"]},
+    "part_width_mm": {"type": ["number", "string"]},
+    "connector_type": {"type": "string"},
+    "connector_pin_count": {"type": ["number", "string"]},
+    "flex_code": {"type": "string"},
+    "pinout_id": {"type": "string"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": true
+}

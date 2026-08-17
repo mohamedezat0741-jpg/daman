@@ -1,0 +1,7 @@
+Accessory Type: screen_protector
+Brand: Samsung
+Model: Galaxy A15
+Screen Family: A15-flat
+Notes: verified shared screen protector family with Galaxy A15 5G
+verified_by: tech-hossam
+last_verified_at: 2026-07-16

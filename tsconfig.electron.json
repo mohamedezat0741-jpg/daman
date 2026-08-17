@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist/electron",
+    "rootDir": ".",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"]
+  },
+  "include": [
+    "app/electron/**/*.ts",
+    "app/electron/**/*.cts",
+    "app/shared/**/*.ts",
+    "app/shared/**/*.cts",
+    "app/server/**/*.ts",
+    "app/server/**/*.cts"
+  ]
+}

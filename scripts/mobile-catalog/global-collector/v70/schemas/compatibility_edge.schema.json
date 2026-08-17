@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DAMAN V7.0 Compatibility Edge",
+  "description": "One independent (part -> target device) compatibility relation with evidence and confidence.",
+  "type": "object",
+  "required": ["compatibility_edge_id", "part_id", "target_device_id", "compatibility_type", "compatibility_level"],
+  "properties": {
+    "compatibility_edge_id": {"type": "string"},
+    "part_id": {"type": "string"},
+    "source_device_id": {"type": "string"},
+    "target_device_id": {"type": "string"},
+    "compatibility_type": {"type": "string", "enum": ["CASE_FIT", "SCREEN_PROTECTOR_FIT", "CAMERA_PROTECTOR_FIT", "DISPLAY_MODULE_FIT", "BATTERY_FIT", "CHARGING_PORT_FIT", "INTERNAL_PART_FIT"]},
+    "compatibility_level": {"type": "string", "enum": ["VERIFIED_EXACT", "VERIFIED_COMPATIBLE", "LIKELY_COMPATIBLE", "PARTIAL_FIT", "MODIFICATION_REQUIRED", "VISUALLY_SIMILAR_ONLY", "NOT_COMPATIBLE", "UNKNOWN"]},
+    "physical_fit_score": {"type": ["number", "null"]},
+    "functional_fit_score": {"type": ["number", "null"]},
+    "cosmetic_fit_score": {"type": ["number", "null"]},
+    "overall_fit_score": {"type": ["number", "null"]},
+    "hard_constraints_passed": {"type": "boolean"},
+    "hard_constraint_failures": {"type": "array"},
+    "required_modification": {"type": "string"},
+    "known_limitations": {"type": "array"},
+    "evidence_sources": {"type": "array"},
+    "strongest_evidence_tier": {"type": ["string", "null"]},
+    "confidence": {"type": "string", "enum": ["VERY_HIGH", "HIGH", "MEDIUM", "LOW", "UNVERIFIED"]},
+    "verification_status": {"type": "string"},
+    "verified_by": {"type": "string"},
+    "verified_at": {"type": "string"},
+    "created_at": {"type": "string"},
+    "updated_at": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,2 @@
+device_id,brand,manufacturer,commercial_name,canonical_model_name,device_family,series_name,variant_name,model_code,regional_model_code,market_region,country_availability,release_date,release_year,announcement_date,discontinued,device_type,form_factor,source_status,governance_status
+dev_EXAMPLE00000001,EXAMPLE_BRAND,EXAMPLE_BRAND,Example Phone X,example phone x,Example Family,Example Series,Base,EX-000,EX-000-EG,global,EG;SA,,2024,,false,smartphone,bar,schema_example_not_evidence,example_fixture_never_import

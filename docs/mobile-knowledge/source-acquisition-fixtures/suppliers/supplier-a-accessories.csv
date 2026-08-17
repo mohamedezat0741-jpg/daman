@@ -1,0 +1,4 @@
+SKU,Brand,Model,Accessory Type,Connector,Wattage,Compatible,Retail Price,Stock Qty,Notes
+SKA-001,Samsung,Galaxy A15,cable,usb_c,,Galaxy A15,199,12,USB-C fast cable
+SKA-002,Samsung,Galaxy A15,charger,usb_c,25,Galaxy A15,299,6,25W PD charger
+SKA-003,Samsung,Galaxy A15,case,,,A15 / A15 5G,149,20,Slim case fits A15 and A15 5G

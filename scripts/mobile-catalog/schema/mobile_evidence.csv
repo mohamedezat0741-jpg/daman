@@ -1,0 +1,1 @@
+evidence_id,source_id,device_id,variant_id,field_key,document_title,document_type,source_url,evidence_quote,evidence_location,page_or_section,publication_date,retrieved_at,content_hash,exact_match,identity_match,unit_match,semantic_match,independent_evidence,circular_evidence,production_eligible,warnings

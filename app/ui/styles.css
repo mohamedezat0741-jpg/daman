@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  direction: rtl;
+  background:
+    radial-gradient(circle at top right, rgba(16, 185, 129, 0.12), transparent 28%),
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.08), transparent 22%),
+    #020617;
+  color: #e2e8f0;
+}
+* { box-sizing: border-box; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.55); border-radius: 999px; }
+*::-webkit-scrollbar-track { background: rgba(15, 23, 42, 0.4); }
+button, input, select, textarea { font: inherit; }
+input, select, textarea { transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease; }
+input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12); }
+
+
+@keyframes posStepEnter {
+  from { opacity: 0; transform: translateY(10px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes posSoftEnter {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes posReadyPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.18); }
+  50% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+}
+
+@keyframes posProgressFill {
+  from { opacity: 0.72; }
+  to { opacity: 1; }
+}
+
+.pos-step-enter {
+  animation: posStepEnter 180ms ease-out;
+}
+
+.pos-soft-enter {
+  animation: posSoftEnter 160ms ease-out;
+}
+
+.pos-ready-pill {
+  animation: posReadyPulse 1600ms ease-in-out infinite;
+}
+
+.pos-progress-fill {
+  transition: width 220ms ease;
+  animation: posProgressFill 220ms ease-out;
+}

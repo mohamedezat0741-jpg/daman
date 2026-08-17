@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GMC SCALE-02B candidate source (supplier discovery queue record)",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "source_candidate_id", "organization", "country", "website", "source_category", "catalog_categories",
+    "supported_brands", "expected_catalog_format", "estimated_rows_min", "estimated_rows_max",
+    "estimated_fitment_claims", "estimated_compatibility_edges", "public_catalog_available", "contact_email",
+    "WhatsApp", "Telegram", "source_tier_candidate", "authorization_status", "acquisition_priority",
+    "discovery_evidence_url", "contact_status", "next_action", "notes"
+  ],
+  "properties": {
+    "source_candidate_id": {"type": "string", "minLength": 1},
+    "organization": {"type": "string", "minLength": 1, "description": "Real, attributable organization name"},
+    "country": {"type": "string"},
+    "website": {"type": "string", "description": "Public URL or empty"},
+    "source_category": {"type": "string", "enum": [
+      "hydrogel_template_system", "display_module_supplier", "screen_protector_supplier",
+      "case_accessory_supplier", "spare_parts_catalog", "official_device_evidence",
+      "workshop_verification", "marketplace_aggregator"]},
+    "catalog_categories": {"type": "array", "items": {"type": "string"}},
+    "supported_brands": {"type": "array", "items": {"type": "string"}},
+    "expected_catalog_format": {"type": "string"},
+    "estimated_rows_min": {"type": "integer", "minimum": 0},
+    "estimated_rows_max": {"type": "integer", "minimum": 0},
+    "estimated_fitment_claims": {"type": "integer", "minimum": 0},
+    "estimated_compatibility_edges": {"type": "integer", "minimum": 0},
+    "public_catalog_available": {"type": ["boolean", "string"]},
+    "contact_email": {"type": "string", "description": "EMPTY unless publicly documented; never guessed"},
+    "WhatsApp": {"type": "string", "description": "EMPTY unless publicly documented; never guessed"},
+    "Telegram": {"type": "string", "description": "EMPTY unless publicly documented; never guessed"},
+    "contact_public_source": {"type": "string", "description": "URL proving a contact field is publicly documented"},
+    "source_tier_candidate": {"type": "string", "enum": [
+      "TIER_1_MANUFACTURER_SERVICE_EVIDENCE", "TIER_2_TRUSTED_REPAIR_REFERENCE",
+      "TIER_3_SUPPLIER_FITMENT_CLAIM", "TIER_4_WORKSHOP_VERIFICATION",
+      "MARKETPLACE_AGGREGATOR", "UNKNOWN"]},
+    "authorization_status": {"type": "string"},
+    "acquisition_priority": {"type": "string", "enum": ["CRITICAL", "HIGH", "MEDIUM", "LOW"]},
+    "discovery_evidence_url": {"type": "string", "minLength": 1, "description": "Attributable public URL where this candidate was discovered"},
+    "contact_status": {"type": "string"},
+    "next_action": {"type": "string"},
+    "notes": {"type": "string"}
+  }
+}

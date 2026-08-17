@@ -1,0 +1,85 @@
+{
+  "projectName": "DAMAN POS",
+  "repoPath": "J:\\DAMAN_POS_V8_7_7_WORKFORCE_ROOT_REBUILD",
+  "branch": "master",
+  "head": "41a97f4c25c43b8a4e687e6f557c1167eb0ba8e7",
+  "currentStableTag": "DAMAN_MOBILE_KNOWLEDGE_SUPPLIER_QUALITY_DASHBOARD_MKI13A_FULL_STABLE",
+  "latestPhase": "MKI-13A_FULL — Supplier Data Quality Dashboard / Production Supplier Rollout",
+  "latestVerdict": "PASS_MKI13A_FULL_SUPPLIER_QUALITY_DASHBOARD_ROLLOUT",
+  "operationalReadiness": "READY_FOR_REAL_SUPPLIER_FILES_WITH_REVIEW / READY_FOR_PRODUCTION_SUPPLIER_REVIEW",
+  "generated": "2026-07-16",
+  "note": "Pack requested with base 5958b94a (MKI-12A); MKI-13A was approved and committed, so HEAD is 41a97f4c. Content reflects true latest state through MKI-13A.",
+  "safetyDoctrine": [
+    "Audit-first; no guesswork; no AI-generated facts without a source",
+    "No auto business execution (Sale/Purchase/Campaign/WhatsApp/Approval)",
+    "No product creation/update; no stock mutation; no price mutation",
+    "No POS/sales/purchases/invoices/cashbox/ledger/customer-balance mutation",
+    "No WhatsApp/campaign/Telegram unless a phase explicitly approves",
+    "No scraping/crawling; no online lookup by default; no image downloads",
+    "Persistence pattern: preview -> review -> approve:true -> service route -> audit",
+    "Compatibility Studio is the only governed compatibility authority",
+    "Source Acquisition/Supplier Onboarding/Dashboard never create products or stock; supplier_sku is external only"
+  ],
+  "keyModules": [
+    "POS execution", "Products", "WhatsApp Center", "Marketing", "Workforce", "Feasibility",
+    "Assistant Command Center", "Compatibility Studio", "Mobile Knowledge", "Accessory Intelligence",
+    "Source Acquisition", "Supplier Onboarding", "Supplier Pilot / Template Library", "Supplier Quality Dashboard"
+  ],
+  "latestTags": [
+    { "tag": "DAMAN_MOBILE_KNOWLEDGE_SOURCE_ACQUISITION_AUDIT_MKI10A_STABLE", "commit": "d5fcc4f8" },
+    { "tag": "DAMAN_MOBILE_KNOWLEDGE_SOURCE_ACQUISITION_COMPLETE_MKI10B_FULL_STABLE", "commit": "87e7460e" },
+    { "tag": "DAMAN_MOBILE_KNOWLEDGE_SUPPLIER_ONBOARDING_MKI11A_FULL_STABLE", "commit": "edf4c87e" },
+    { "tag": "DAMAN_MOBILE_KNOWLEDGE_REAL_SUPPLIER_PILOT_MKI12A_FULL_STABLE", "commit": "5958b94a" },
+    { "tag": "DAMAN_MOBILE_KNOWLEDGE_SUPPLIER_QUALITY_DASHBOARD_MKI13A_FULL_STABLE", "commit": "41a97f4c" }
+  ],
+  "services": [
+    { "file": "mobile-knowledge-import.service.ts", "purpose": "phone profile import", "io": "analyze read-only; approve writes profile layer", "boundary": "approve-gated; no products/stock/price" },
+    { "file": "mobile-knowledge-search.service.ts", "purpose": "device search", "io": "SELECT-only", "boundary": "read-only" },
+    { "file": "mobile-knowledge-product-link.service.ts", "purpose": "product<->profile links", "io": "writes product_mobile_profile_links only", "boundary": "products.edit + confirm:true" },
+    { "file": "mobile-knowledge-compatibility-bridge.service.ts", "purpose": "read governed compat", "io": "SELECT-only", "boundary": "no governed writes" },
+    { "file": "mobile-knowledge-accessory-fact-importer.service.ts", "purpose": "accessory facts", "io": "approve writes 6 tables + history", "boundary": "approve:true + actorId; forbidden-key scan" },
+    { "file": "mobile-knowledge-accessory-matching.service.ts", "purpose": "accessory matching", "io": "SELECT-only", "boundary": "governed only from Studio" },
+    { "file": "mobile-knowledge-source-acquisition.service.ts", "purpose": "parse/preview/route source files", "io": "analyze read-only; approve routes to 9D", "boundary": "no products/stock/price/POS/messaging; no network" },
+    { "file": "mobile-knowledge-supplier-onboarding.service.ts", "purpose": "supplier/template CRUD + template analyze/approve", "io": "writes 3 onboarding tables; approve routes to 10B->9D", "boundary": "mapping forbids business targets" },
+    { "file": "mobile-knowledge-supplier-quality.service.ts", "purpose": "quality scoring + conflict detection", "io": "pure (no DB)", "boundary": "advisory only" },
+    { "file": "mobile-knowledge-supplier-quality-dashboard.service.ts", "purpose": "review dashboard", "io": "SELECT-only + read-only analyze", "boundary": "never approves/persists" }
+  ],
+  "uiSurfaces": [
+    "MobileKnowledgePage.tsx",
+    "components/SourceAcquisitionInbox.tsx",
+    "components/SupplierOnboardingWizard.tsx",
+    "components/SupplierTemplateLibraryPanel.tsx",
+    "components/SupplierQualityDashboard.tsx",
+    "Accessory Intelligence section (in MobileKnowledgePage)",
+    "Compatible Accessories section (in MobileKnowledgePage)"
+  ],
+  "migrations": [
+    { "id": "079/080", "name": "retail_intelligence_foundation / compatibility_studio_governance_runtime", "tables": ["device_brands/families/models/aliases/variants", "compatibility_profiles", "device_profile_links", "product_profile_links", "product_graph_edges"] },
+    { "id": "121", "name": "mobile_knowledge_foundation", "tables": ["mobile_device_profiles", "mobile_device_images", "mobile_device_sources", "product_mobile_profile_links", "mobile_accessory_compatibility"] },
+    { "id": "122", "name": "mobile_device_accessory_intelligence", "tables": ["mobile_device_source_facts", "mobile_device_box_contents", "mobile_device_accessory_requirements", "mobile_device_fitment_dimensions", "mobile_device_compatibility_facts", "mobile_device_accessory_fact_history"] },
+    { "id": "123", "name": "mobile_knowledge_source_acquisition_suppliers", "tables": ["mobile_knowledge_source_suppliers", "mobile_knowledge_source_mapping_templates", "mobile_knowledge_source_template_audit"] }
+  ],
+  "devDbFacts": {
+    "products": 173,
+    "mobile_device_accessory_requirements": 17,
+    "mobile_device_compatibility_facts": 4,
+    "mobile_device_accessory_fact_history": 35,
+    "forbiddenTablesUnchanged": true,
+    "dbAndBackupsGitignored": true
+  },
+  "validationCommands": [
+    "npm.cmd run build:server",
+    "npm.cmd run build:ui",
+    "npm.cmd run build:electron",
+    "npm.cmd run check:api-contract"
+  ],
+  "latestValidation": { "phase": "MKI-13A_FULL", "testFiles": 33, "subtests": 301, "failures": 0, "buildsExit0": true },
+  "forbiddenActions": [
+    "create/update products", "mutate stock", "mutate price",
+    "POS/sales/purchases/invoices/cashbox/ledger/customer-balance mutation",
+    "WhatsApp/campaign/Telegram actions", "scraping/crawling/online lookup/image download",
+    "write governed Compatibility Studio tables", "commit data/*.db or backups",
+    "auto-import without approve:true"
+  ],
+  "recommendedNextPhase": "MKI-14A — Production Supplier File Onboarding / Real Data Acceptance Batch"
+}

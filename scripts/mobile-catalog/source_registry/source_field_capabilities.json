@@ -1,0 +1,10 @@
+{
+  "_doc": "Which fields each source can supply (so the pipeline knows what to expect and what stays missing).",
+  "capabilities": {
+    "preserved_evidence_v6": {"identity": true, "body_geometry": true, "front_geometry": false, "display_technical": false, "images": true},
+    "official_manufacturer_specs": {"identity": true, "body_geometry": true, "front_geometry": "partial", "display_technical": false, "images": true},
+    "mobizil": {"identity": true, "body_geometry": true, "front_geometry": false, "display_technical": false, "specs": true},
+    "lucentparts": {"identity": "claim_only", "part": true, "display_connector": false, "display_pinout": false, "display_flex": false, "claimed_models": true},
+    "canonical_expansion_batch_04a": {"identity": true, "model_codes": true, "body_geometry": "partial", "display_technical": false}
+  }
+}

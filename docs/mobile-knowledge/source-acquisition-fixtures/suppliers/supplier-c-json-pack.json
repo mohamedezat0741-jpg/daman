@@ -1,0 +1,4 @@
+[
+  { "Accessory Type": "screen_protector", "Brand": "Samsung", "Model": "Galaxy A15", "Screen Family": "A15-flat", "Notes": "Tempered glass flat", "SKU": "SKC-01", "Retail Price": 89, "Stock Qty": 40 },
+  { "Accessory Type": "charger", "Brand": "Samsung", "Model": "Galaxy A15", "Connector": "usb_c", "Wattage": 25, "Notes": "PD charger", "SKU": "SKC-02", "Retail Price": 299, "Stock Qty": 7 }
+]

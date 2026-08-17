@@ -1,0 +1,6 @@
+[
+  { "accessory_type": "cable", "compatible_brand": "Samsung", "compatible_model": "Galaxy A15", "connector": "usb_c", "notes": "USB-C to USB-C 60W braided", "supplier_sku": "SKU-CAB-001", "retail_price": 45.0, "stock": 20 },
+  { "accessory_type": "charger", "compatible_brand": "Samsung", "compatible_model": "Galaxy A15", "connector": "usb_c", "wattage": 25, "standard": "PD", "notes": "25W PD wall charger", "supplier_sku": "SKU-CHG-025", "retail_price": 120.0, "stock": 8 },
+  { "accessory_type": "screen_protector", "compatible_brand": "Samsung", "compatible_model": "Galaxy A15", "screen_family": "A15-flat", "notes": "Tempered glass flat 2.5D", "supplier_sku": "SKU-SP-A15", "retail_price": 30.0, "stock": 50 },
+  { "accessory_type": "case", "compatible_brand": "Samsung", "compatible_model": "Galaxy A15", "case_family": "A15-body", "notes": "TPU clear case fits A15 and A15 5G", "supplier_sku": "SKU-CS-A15", "retail_price": 25.0, "stock": 40 }
+]

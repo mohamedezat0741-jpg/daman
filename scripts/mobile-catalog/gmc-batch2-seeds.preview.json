@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "round": "GMC-2B-R1",
+    "purpose": "Locked official Samsung seed preview for Batch 2 (A26 5G + A06 5G) — identity resolution only, NO specs.",
+    "acceptance": "accepted=true requires: samsung.com host, HTTP 200, commercial identity (family slug in canonical + visible model code, never filename-only), network generation proven 5G (4G variants rejected), acceptable page role.",
+    "networkSeparation": "A06 4G (SM-A065F) was live-tested and REJECTED with a 4g_variant blocker; only the 5G SM-A066E family is accepted.",
+    "regionalPriority": "Egypt first; A06 5G has no Egypt page so its verified Levant SM-A066E page is used."
+  },
+  "galaxy-a26-5g": {
+    "commercialName": "Galaxy A26 5G",
+    "verifiedBaseModelCode": "SM-A266B",
+    "region": "Egypt",
+    "networkGeneration": "5G",
+    "product": { "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a26-5g-black-256gb-sm-a266bzkjmea/", "fullSku": "SM-A266BZKJMEA", "pageRole": "product_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "support": { "url": "https://www.samsung.com/eg/support/model/SM-A266BZIJMEA/", "fullSku": "SM-A266BZIJMEA", "pageRole": "support_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "rejected": [],
+    "readinessState": "fully_seeded"
+  },
+  "galaxy-a06-5g": {
+    "commercialName": "Galaxy A06 5G",
+    "verifiedBaseModelCode": "SM-A066E",
+    "region": "Levant",
+    "networkGeneration": "5G",
+    "product": { "url": "https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a06-5g-light-green-128gb-sm-a066elgvmea/", "fullSku": "SM-A066ELGVMEA", "pageRole": "product_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "support": { "url": "https://www.samsung.com/levant/support/model/SM-A066EZAVMEA/", "fullSku": "SM-A066EZAVMEA", "pageRole": "support_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "rejected": [ { "url": "https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a06-black-128gb-sm-a065fzkgmea/", "detectedIdentity": "SM-A065F (Galaxy A06 4G)", "blockers": ["model_code_not_officially_present", "4g_variant"], "reason": "4g_variant" } ],
+    "readinessState": "fully_seeded"
+  }
+}

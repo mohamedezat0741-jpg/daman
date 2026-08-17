@@ -1,0 +1,11 @@
+import { DatabaseSync } from 'node:sqlite';
+import path from 'node:path';
+import fs from 'node:fs';
+const dataDir = path.join(process.cwd(), 'data');
+fs.mkdirSync(dataDir, { recursive: true });
+const dbPath = path.join(dataDir, 'daman-pos.db');
+const db = new DatabaseSync(dbPath);
+const rows = db.prepare('PRAGMA table_info(purchases)').all();
+console.log('DB PATH:', dbPath);
+console.log(JSON.stringify(rows, null, 2));
+db.close();

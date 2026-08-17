@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DAMAN SCALE-02 Source Pack Manifest",
+  "description": "Every real data pack must be declared. Unknown source identity is quarantined until reviewed. Tier is never inferred; marketplace data is never silently Tier 1/2.",
+  "type": "object",
+  "required": ["source_pack_id", "organization", "source_tier", "record_types"],
+  "properties": {
+    "source_pack_id": {"type": "string"},
+    "organization": {"type": "string"},
+    "source_name": {"type": "string"},
+    "source_type": {"type": "string"},
+    "source_tier": {"type": "string", "enum": ["TIER_1_MANUFACTURER_SERVICE_EVIDENCE", "TIER_2_TRUSTED_REPAIR_REFERENCE", "TIER_3_SUPPLIER_FITMENT_CLAIM", "TIER_4_WORKSHOP_VERIFICATION", "UNKNOWN"]},
+    "official_manufacturer": {"type": "boolean"},
+    "authorized_distributor": {"type": "boolean"},
+    "source_urls": {"type": "array"},
+    "local_files": {"type": "array"},
+    "brands": {"type": "array"},
+    "record_types": {"type": "array"},
+    "country_or_region": {"type": "string"},
+    "catalog_date": {"type": "string"},
+    "received_at": {"type": "string"},
+    "license_or_usage_note": {"type": "string"},
+    "parser_adapter": {"type": "string"},
+    "confidence": {"type": "string"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": true
+}

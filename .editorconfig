@@ -1,0 +1,14 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = crlf
+insert_final_newline = true
+
+[*.{ts,tsx,cts,mts,js,jsx,json,md}]
+charset = utf-8
+end_of_line = crlf
+insert_final_newline = true
+
+[Makefile]
+indent_style = tab

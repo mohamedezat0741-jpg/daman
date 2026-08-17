@@ -1,0 +1,4 @@
+SKU,Brand,Model,Type,Connector,Wattage,Retail Price,Stock Qty,Extra Field,Notes
+ALP-1,Samsung,Galaxy A15,cable,usb_c,,199,12,foo,USB-C braided cable
+ALP-2,Samsung,Galaxy A15,charger,usb_c,25,299,6,bar,25W PD charger
+ALP-3,Samsung,Galaxy A15,screen_protector,,,89,30,baz,Tempered glass flat

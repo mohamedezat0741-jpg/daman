@@ -1,0 +1,17 @@
+{
+  "_doc": "Global collection + governance policies.",
+  "policies": {
+    "read_only": true,
+    "no_login_forms_cart_purchase": true,
+    "respect_robots": true,
+    "cache_all_fetches": true,
+    "content_hash_dedup": true,
+    "append_only_raw": true,
+    "deterministic_replay_offline": true,
+    "no_dev_db_writes": true,
+    "no_production_writes": true,
+    "supplier_claim_never_auto_verified": true,
+    "variant_separation": ["4G!=5G", "Pro!=Pro+", "base!=Plus", "base!=Ultra", "Fold!=Flip", "regional-geometry-distinct"],
+    "synthetic_data_never_in_research_outputs": true
+  }
+}

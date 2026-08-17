@@ -1,0 +1,73 @@
+{
+  "_doc": "DAMAN GMC industrial source registry. Tracked. Every real source used by the platform is declared here. Tier is NEVER inferred; official_manufacturer/authorized_distributor set only when truly established.",
+  "sources": [
+    {
+      "source_id": "preserved_evidence_v6",
+      "organization": "DAMAN preserved project evidence (Apple/Samsung/POCO V4-V6.5)",
+      "source_type": "PRESERVED_PROJECT_EVIDENCE",
+      "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+      "local_file": "data/mobile-catalog-research/global-collector-v6-7/canonical_devices.jsonl",
+      "supported_brands": ["Apple", "Samsung", "POCO"],
+      "supported_record_types": ["DEVICE_IDENTITY", "DEVICE_SPECIFICATION"],
+      "authentication_required": false, "visibility": "private",
+      "rate_limit": null, "parser_adapter": "preserved_v6", "robots_policy_note": "internal",
+      "enabled": true, "collection_priority": 1, "last_successful_run": null, "failure_count": 0,
+      "retry_policy": {"max_retries": 0, "backoff_seconds": 0}
+    },
+    {
+      "source_id": "official_manufacturer_specs",
+      "organization": "Official manufacturer specification pages (Samsung / OPPO / Apple / Xiaomi)",
+      "source_type": "OFFICIAL_PRODUCT_SPECIFICATIONS",
+      "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+      "base_url": "manufacturer official domains",
+      "supported_brands": ["Samsung", "Apple", "OPPO", "Xiaomi", "Redmi", "POCO", "realme", "vivo", "Honor"],
+      "supported_record_types": ["DEVICE_IDENTITY", "DEVICE_SPECIFICATION", "OEM_PART_CROSS_REFERENCE"],
+      "authentication_required": false, "visibility": "public",
+      "rate_limit": {"requests_per_minute": 20}, "parser_adapter": "official_specs",
+      "robots_policy_note": "respect robots; read-only; no login", "enabled": true,
+      "collection_priority": 1, "last_successful_run": "2026-07-28", "failure_count": 0,
+      "retry_policy": {"max_retries": 2, "backoff_seconds": 30}
+    },
+    {
+      "source_id": "mobizil",
+      "organization": "Mobizil (Arabic device technical reference)",
+      "source_type": "TECHNICAL_REFERENCE_PAGE",
+      "source_tier": "TIER_2_TRUSTED_REPAIR_REFERENCE",
+      "base_url": "https://mobizil.com/",
+      "supported_brands": ["Xiaomi", "Redmi", "POCO", "OPPO", "realme", "Samsung", "vivo", "Honor", "Infinix", "Tecno"],
+      "supported_record_types": ["DEVICE_SPECIFICATION"],
+      "authentication_required": false, "visibility": "public",
+      "rate_limit": {"requests_per_minute": 30, "min_delay_seconds": 1.5}, "parser_adapter": "mobizil_adapter",
+      "robots_policy_note": "read-only GET; rate-limited; cached; no login/forms/cart", "enabled": true,
+      "collection_priority": 2, "last_successful_run": "2026-07-28", "failure_count": 0,
+      "retry_policy": {"max_retries": 2, "backoff_seconds": 30}
+    },
+    {
+      "source_id": "lucentparts",
+      "organization": "Lucentparts (display-module supplier catalog)",
+      "source_type": "SUPPLIER_PRODUCT_PAGE",
+      "source_tier": "TIER_3_SUPPLIER_FITMENT_CLAIM",
+      "base_url": "https://www.lucentparts.com/",
+      "supported_brands": ["Samsung", "Apple", "OPPO", "Xiaomi", "realme"],
+      "supported_record_types": ["DISPLAY_MODULE", "SUPPLIER_FITMENT", "OEM_PART_CROSS_REFERENCE"],
+      "authentication_required": false, "visibility": "public",
+      "rate_limit": {"requests_per_minute": 20, "min_delay_seconds": 2.0}, "parser_adapter": "generic_supplier",
+      "robots_policy_note": "read-only; supplier claim is Tier-3, never auto-VERIFIED", "enabled": true,
+      "collection_priority": 3, "last_successful_run": null, "failure_count": 4,
+      "retry_policy": {"max_retries": 3, "backoff_seconds": 60}
+    },
+    {
+      "source_id": "canonical_expansion_batch_04a",
+      "organization": "Human-reviewed evidence-backed canonical expansion (official manufacturer evidence package)",
+      "source_type": "CANONICAL_EXPANSION_EVIDENCE",
+      "source_tier": "TIER_1_MANUFACTURER_SERVICE_EVIDENCE",
+      "local_file": "data/mobile-catalog-compatibility-input/canonical-expansion-batch-04a/",
+      "supported_brands": ["Samsung", "OPPO"],
+      "supported_record_types": ["DEVICE_IDENTITY", "DEVICE_SPECIFICATION"],
+      "authentication_required": false, "visibility": "private",
+      "rate_limit": null, "parser_adapter": "canonical_expansion", "robots_policy_note": "human-reviewed evidence package",
+      "enabled": true, "collection_priority": 1, "last_successful_run": "2026-07-29", "failure_count": 0,
+      "retry_policy": {"max_retries": 0, "backoff_seconds": 0}
+    }
+  ]
+}

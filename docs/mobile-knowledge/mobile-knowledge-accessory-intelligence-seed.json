@@ -1,0 +1,82 @@
+{
+  "packId": "mobile-knowledge-accessory-intelligence-seed-mki9h",
+  "version": 1,
+  "sourceKind": "manual_seed",
+  "sourceRef": "controlled-accessory-intelligence-seed",
+  "sourceTitle": "Controlled Accessory Intelligence Seed",
+  "notes": "Controlled, source-stamped accessory-intelligence facts for hermetic import + matching proof (MKI-9H). Knowledge-only: no catalog references, no money, no messaging, no external network. Facts that are not source-backed are marked unknown/needs_review with confidence <= 0.5. This is NOT a dev-DB import; a separately approved phase (MKI-9I) may import it.",
+  "profiles": [
+    {
+      "deviceKey": "samsung-galaxy-a15",
+      "brand": "Samsung",
+      "model": "Galaxy A15",
+      "sourceFacts": [
+        { "factGroup": "connector", "factKey": "charging_port", "factValue": "USB-C", "normalizedValue": "usb_c", "knowledgeStatus": "verified", "confidenceScore": 0.95, "sourceRef": "samsung-official-a15-spec" },
+        { "factGroup": "charging", "factKey": "wired_charging", "factValue": "25W", "normalizedValue": "25", "numericValue": 25, "unit": "W", "knowledgeStatus": "verified", "confidenceScore": 0.9, "sourceRef": "samsung-official-a15-spec" },
+        { "factGroup": "wireless", "factKey": "wireless_charging", "factValue": "unconfirmed", "knowledgeStatus": "unknown", "confidenceScore": 0.3, "sourceRef": "controlled-unverified" }
+      ],
+      "boxContents": [
+        { "itemType": "charger", "includedStatus": "not_included", "region": "EG", "knowledgeStatus": "verified", "confidenceScore": 0.8, "sourceRef": "samsung-official-a15-box" },
+        { "itemType": "sim_ejector", "includedStatus": "included", "region": "EG", "knowledgeStatus": "verified", "confidenceScore": 0.7, "sourceRef": "samsung-official-a15-box" }
+      ],
+      "accessoryRequirements": [
+        { "accessoryType": "cable", "requirementKey": "connector_type", "requirementValue": "usb_c", "matchRule": "exact", "isRequired": true, "knowledgeStatus": "verified", "confidenceScore": 0.95, "sourceRef": "samsung-official-a15-spec" },
+        { "accessoryType": "charger", "requirementKey": "charging_standard", "requirementValue": "usb_pd", "matchRule": "standard_compatible", "isRequired": true, "knowledgeStatus": "verified", "confidenceScore": 0.7, "sourceRef": "samsung-official-a15-spec" },
+        { "accessoryType": "screen_protector", "requirementKey": "screen_fit_family", "requirementValue": "galaxy-a15-screen", "matchRule": "same_family", "isRequired": true, "knowledgeStatus": "verified", "confidenceScore": 0.85, "sourceRef": "controlled-accessory-intelligence-seed" },
+        { "accessoryType": "case", "requirementKey": "case_fit_family", "requirementValue": "galaxy-a15-body", "matchRule": "same_family", "isRequired": true, "knowledgeStatus": "needs_review", "confidenceScore": 0.5, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ],
+      "fitmentDimensions": [
+        { "dimensionType": "screen_protector_family", "valueText": "galaxy-a15-screen", "knowledgeStatus": "verified", "confidenceScore": 0.85, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ],
+      "compatibilityFacts": [
+        { "factType": "connector", "factKey": "usb_c_cable_candidate", "factValue": "usb_c", "compatibilityScope": "candidate_only", "knowledgeStatus": "derived", "confidenceScore": 0.75, "derivedFrom": { "sourceFactKey": "charging_port", "rule": "same_connector_candidate" }, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ]
+    },
+    {
+      "deviceKey": "samsung-galaxy-a15-5g",
+      "brand": "Samsung",
+      "model": "Galaxy A15 5G",
+      "sourceFacts": [
+        { "factGroup": "connector", "factKey": "charging_port", "factValue": "USB-C", "normalizedValue": "usb_c", "knowledgeStatus": "verified", "confidenceScore": 0.95, "sourceRef": "samsung-official-a15-5g-spec" }
+      ],
+      "boxContents": [
+        { "itemType": "charger", "includedStatus": "not_included", "region": "EG", "knowledgeStatus": "verified", "confidenceScore": 0.8, "sourceRef": "samsung-official-a15-5g-box" }
+      ],
+      "accessoryRequirements": [
+        { "accessoryType": "cable", "requirementKey": "connector_type", "requirementValue": "usb_c", "matchRule": "exact", "isRequired": true, "knowledgeStatus": "verified", "confidenceScore": 0.95, "sourceRef": "samsung-official-a15-5g-spec" },
+        { "accessoryType": "case", "requirementKey": "case_fit_family", "requirementValue": "galaxy-a15-5g-body", "matchRule": "same_family", "isRequired": true, "knowledgeStatus": "verified", "confidenceScore": 0.8, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ],
+      "fitmentDimensions": [
+        { "dimensionType": "case_body_family", "valueText": "galaxy-a15-5g-body", "knowledgeStatus": "needs_review", "confidenceScore": 0.5, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ],
+      "compatibilityFacts": [
+        { "factType": "incompatibility_warning", "factKey": "case_family_conflict", "factValue": "a15_vs_a15_5g_case", "compatibilityScope": "candidate_only", "knowledgeStatus": "conflict", "confidenceScore": 0.4, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ]
+    },
+    {
+      "deviceKey": "apple-iphone-13",
+      "brand": "Apple",
+      "model": "iPhone 13",
+      "sourceFacts": [
+        { "factGroup": "connector", "factKey": "charging_port", "factValue": "Lightning", "normalizedValue": "lightning", "knowledgeStatus": "verified", "confidenceScore": 0.98, "sourceRef": "apple-official-ip13-spec" },
+        { "factGroup": "wireless", "factKey": "wireless_standard", "factValue": "qi", "knowledgeStatus": "needs_review", "confidenceScore": 0.5, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ],
+      "boxContents": [
+        { "itemType": "charger", "includedStatus": "not_included", "region": "EG", "knowledgeStatus": "verified", "confidenceScore": 0.9, "sourceRef": "apple-official-ip13-box" },
+        { "itemType": "cable", "includedStatus": "included", "region": "EG", "knowledgeStatus": "verified", "confidenceScore": 0.85, "sourceRef": "apple-official-ip13-box" }
+      ],
+      "accessoryRequirements": [
+        { "accessoryType": "cable", "requirementKey": "connector_type", "requirementValue": "lightning", "matchRule": "exact", "isRequired": true, "knowledgeStatus": "verified", "confidenceScore": 0.98, "sourceRef": "apple-official-ip13-spec" },
+        { "accessoryType": "screen_protector", "requirementKey": "screen_fit_family", "requirementValue": "iphone-13-screen", "matchRule": "same_family", "isRequired": true, "knowledgeStatus": "verified", "confidenceScore": 0.9, "sourceRef": "controlled-accessory-intelligence-seed" },
+        { "accessoryType": "case", "requirementKey": "case_fit_family", "requirementValue": "iphone-13-body", "matchRule": "same_family", "isRequired": true, "knowledgeStatus": "needs_review", "confidenceScore": 0.5, "sourceRef": "controlled-accessory-intelligence-seed" },
+        { "accessoryType": "camera_lens_protector", "requirementKey": "lens_fit_family", "requirementValue": "iphone-13-lens", "matchRule": "same_family", "isRequired": false, "knowledgeStatus": "needs_review", "confidenceScore": 0.5, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ],
+      "fitmentDimensions": [
+        { "dimensionType": "lens_protector_family", "valueText": "iphone-13-lens", "knowledgeStatus": "needs_review", "confidenceScore": 0.5, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ],
+      "compatibilityFacts": [
+        { "factType": "connector", "factKey": "lightning_cable_candidate", "factValue": "lightning", "compatibilityScope": "candidate_only", "knowledgeStatus": "derived", "confidenceScore": 0.7, "derivedFrom": { "sourceFactKey": "charging_port", "rule": "same_connector_candidate" }, "sourceRef": "controlled-accessory-intelligence-seed" }
+      ]
+    }
+  ]
+}

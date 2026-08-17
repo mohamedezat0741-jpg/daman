@@ -1,0 +1,9 @@
+{
+  "_doc": "Evidence tier ordering + what each tier may do. Tier is never inferred from a URL; it is declared per source.",
+  "tiers": {
+    "TIER_1_MANUFACTURER_SERVICE_EVIDENCE": {"rank": 1, "may_create_canonical": true, "may_alias": true, "may_verify_display": true, "notes": "official manufacturer specs/service/parts catalogs; human-reviewed evidence packages"},
+    "TIER_2_TRUSTED_REPAIR_REFERENCE": {"rank": 2, "may_create_canonical": "only_with_2_independent_agreeing", "may_alias": false, "may_verify_display": false, "notes": "structured repair references, documented teardowns"},
+    "TIER_3_SUPPLIER_FITMENT_CLAIM": {"rank": 3, "may_create_canonical": false, "may_alias": false, "may_verify_display": false, "notes": "supplier/distributor claims; never auto-VERIFIED; feed candidate queue"},
+    "TIER_4_WORKSHOP_VERIFICATION": {"rank": 4, "may_create_canonical": false, "may_alias": false, "may_verify_display": true, "notes": "observed install result under recorded conditions; not manufacturer equivalence"}
+  }
+}

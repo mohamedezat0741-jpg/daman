@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": ["app/shared/*", "shared/*"],
+      "@server/*": ["app/server/*"],
+      "@ui/*": ["app/ui/*"],
+      "@print/*": ["app/print/*"]
+    }
+  }
+}

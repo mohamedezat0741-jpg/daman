@@ -1,0 +1,5 @@
+accessory_type,compatible_brand,compatible_model,connector,wattage,standard,case_family,screen_family,notes,supplier_sku,retail_price,stock,mystery_column
+cable,Samsung,Galaxy A15,usb_c,,,,,USB-C to USB-C 60W braided,SKU-CAB-001,45.00,20,foo
+charger,Samsung,Galaxy A15,usb_c,25,PD,,,25W PD wall charger,SKU-CHG-025,120.00,8,bar
+screen_protector,Samsung,Galaxy A15,,,,,A15-flat,Tempered glass flat 2.5D,SKU-SP-A15,30.00,50,baz
+case,Samsung,Galaxy A15,,,,A15-body,,TPU clear case fits A15 and A15 5G,SKU-CS-A15,25.00,40,qux

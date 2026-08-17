@@ -1,0 +1,9 @@
+{
+  "_doc": "Per-source rate limits + concurrency for polite, resumable collection.",
+  "defaults": {"requests_per_minute": 20, "min_delay_seconds": 1.5, "max_concurrency": 2, "timeout_seconds": 25},
+  "overrides": {
+    "mobizil": {"requests_per_minute": 30, "min_delay_seconds": 1.5, "max_concurrency": 1},
+    "lucentparts": {"requests_per_minute": 20, "min_delay_seconds": 2.0, "max_concurrency": 1},
+    "official_manufacturer_specs": {"requests_per_minute": 20, "min_delay_seconds": 2.0, "max_concurrency": 1}
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "round": "GMC-2A-R1",
+    "purpose": "Locked official Samsung seed preview for Batch 1 (identity resolution only — NO specs extracted).",
+    "acceptance": "accepted=true requires: samsung.com host, HTTP 200, commercial name present, model code present in official page evidence (canonical + visible text, never filename-only), an acceptable page role, and a family match. All six candidates were live-verified.",
+    "regionalPriority": "Egypt first; A16 5G has no Egypt page (Egypt lists the A16 4G SM-A165F), so its verified Levant SM-A166E page is used.",
+    "notForExtraction": "support seeds are identity seeds; specs are extracted from the product page in R2."
+  },
+  "galaxy-a56-5g": {
+    "commercialName": "Galaxy A56 5G",
+    "baseModelCode": "SM-A566B",
+    "region": "Egypt",
+    "product": { "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-256gb-sm-a566bzkwmea/", "fullSku": "SM-A566BZKWMEA", "pageRole": "product_page", "httpStatus": 200, "renderable": true, "identityEvidence": ["canonical", "visible_text"] },
+    "support": { "url": "https://www.samsung.com/eg/support/model/SM-A566BZKVMEA/", "fullSku": "SM-A566BZKVMEA", "pageRole": "support_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "status": "OFFICIAL_SEED_RESOLVED"
+  },
+  "galaxy-a36-5g": {
+    "commercialName": "Galaxy A36 5G",
+    "baseModelCode": "SM-A366B",
+    "region": "Egypt",
+    "product": { "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a36-5g-awesome-lime-128gb-sm-a366blgpmea/", "fullSku": "SM-A366BLGPMEA", "pageRole": "product_page", "httpStatus": 200, "renderable": true, "identityEvidence": ["canonical", "visible_text"] },
+    "support": { "url": "https://www.samsung.com/eg/support/model/SM-A366BLVPMEA/", "fullSku": "SM-A366BLVPMEA", "pageRole": "support_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "status": "OFFICIAL_SEED_RESOLVED"
+  },
+  "galaxy-a16-5g": {
+    "commercialName": "Galaxy A16 5G",
+    "baseModelCode": "SM-A166E",
+    "region": "Levant",
+    "product": { "url": "https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a16-5g-light-green-256gb-sm-a166elgimea/", "fullSku": "SM-A166ELGIMEA", "pageRole": "product_page", "httpStatus": 200, "renderable": true, "identityEvidence": ["canonical", "visible_text"] },
+    "support": { "url": "https://www.samsung.com/levant/support/model/SM-A166ELGIMEA/", "fullSku": "SM-A166ELGIMEA", "pageRole": "support_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "status": "OFFICIAL_SEED_RESOLVED"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "source": "controlled_seed",
+  "note": "Knowledge-only governed compatibility sample for the Mobile Knowledge read-only bridge (MKI-8F3). NOT a dev-DB import: it carries no price/stock/POS/business fields and describes only Compatibility Studio concepts (compatibility_profiles / device_profile_links / product_profile_links / product_graph_edges). A separately approved phase (MKI-8F7) may import it into the dev DB. Product ids are sample references, not real inventory.",
+  "devices": [
+    { "deviceModelId": "seed-dm-a15", "mobileProfileId": "seed-mp-a15", "brand": "Samsung", "model": "Galaxy A15" },
+    { "deviceModelId": "seed-dm-a15-5g", "mobileProfileId": "seed-mp-a15-5g", "brand": "Samsung", "model": "Galaxy A15 5G" },
+    { "deviceModelId": "seed-dm-ip13", "mobileProfileId": "seed-mp-ip13", "brand": "Apple", "model": "iPhone 13" }
+  ],
+  "products": [
+    { "productId": "seed-prod-a15-glass", "name": "Galaxy A15 Tempered Glass", "brand": "Generic", "categoryId": "screen_protector" },
+    { "productId": "seed-prod-a15-case", "name": "Galaxy A15 Silicone Case", "brand": "Generic", "categoryId": "case" },
+    { "productId": "seed-prod-a15-port", "name": "Galaxy A15 Charging Port Flex", "brand": "OEM", "categoryId": "spare_part" },
+    { "productId": "seed-prod-a15-popsocket", "name": "Galaxy A15 Grip Holder", "brand": "Generic", "categoryId": "accessory" },
+    { "productId": "seed-prod-a15-pending-grip", "name": "Galaxy A15 Unverified Grip", "brand": "Generic", "categoryId": "accessory" },
+    { "productId": "seed-prod-a155g-case", "name": "Galaxy A15 5G Slim Case", "brand": "Generic", "categoryId": "case" },
+    { "productId": "seed-prod-ip13-glass", "name": "iPhone 13 Tempered Glass", "brand": "Generic", "categoryId": "screen_protector" },
+    { "productId": "seed-prod-ip13-case", "name": "iPhone 13 Silicone Case", "brand": "Generic", "categoryId": "case" },
+    { "productId": "seed-prod-ip13-cable", "name": "iPhone 13 Lightning Cable", "brand": "Generic", "categoryId": "cable" },
+    { "productId": "seed-prod-ip13-display", "name": "iPhone 13 OLED Display Assembly", "brand": "OEM", "categoryId": "spare_part" },
+    { "productId": "seed-prod-ip13-charger", "name": "Universal 20W USB-C Charger", "brand": "Generic", "categoryId": "charger" },
+    { "productId": "seed-prod-ip13-badcase", "name": "iPhone 12 Case (wrong model)", "brand": "Generic", "categoryId": "case" }
+  ],
+  "compatibilityProfiles": [
+    { "compatibilityProfileId": "seed-cp-a15-screen", "code": "SEED-A15-SCREEN", "name": "Galaxy A15 Screen Fit", "type": "screen_fit", "fitPrecision": "exact_fit", "confidenceScore": 0.95, "status": "active", "notes": "controlled_seed" },
+    { "compatibilityProfileId": "seed-cp-a15-case", "code": "SEED-A15-CASE", "name": "Galaxy A15 Case Fit", "type": "case_fit", "fitPrecision": "exact_fit", "confidenceScore": 0.9, "status": "active", "notes": "controlled_seed" },
+    { "compatibilityProfileId": "seed-cp-a15-port", "code": "SEED-A15-PORT", "name": "Galaxy A15 Charging Port Part", "type": "repair_fit", "fitPrecision": "exact_fit", "confidenceScore": 0.85, "status": "active", "notes": "controlled_seed" },
+    { "compatibilityProfileId": "seed-cp-a155g-case", "code": "SEED-A155G-CASE", "name": "Galaxy A15 5G Case Fit", "type": "case_fit", "fitPrecision": "verified_shared_fit", "confidenceScore": 0.75, "status": "active", "notes": "controlled_seed" },
+    { "compatibilityProfileId": "seed-cp-ip13-screen", "code": "SEED-IP13-SCREEN", "name": "iPhone 13 Screen Fit", "type": "screen_fit", "fitPrecision": "exact_fit", "confidenceScore": 0.95, "status": "active", "notes": "controlled_seed" },
+    { "compatibilityProfileId": "seed-cp-ip13-case", "code": "SEED-IP13-CASE", "name": "iPhone 13 Case Fit", "type": "case_fit", "fitPrecision": "exact_fit", "confidenceScore": 0.9, "status": "active", "notes": "controlled_seed" },
+    { "compatibilityProfileId": "seed-cp-ip13-cable", "code": "SEED-IP13-CABLE", "name": "iPhone 13 Cable Fit", "type": "cable_fit", "fitPrecision": "soft_fit", "confidenceScore": 0.6, "status": "active", "notes": "controlled_seed" },
+    { "compatibilityProfileId": "seed-cp-ip13-display", "code": "SEED-IP13-DISPLAY", "name": "iPhone 13 Display Part", "type": "repair_fit", "fitPrecision": "exact_fit", "confidenceScore": 0.8, "status": "active", "notes": "controlled_seed" },
+    { "compatibilityProfileId": "seed-cp-ip13-charger", "code": "SEED-IP13-CHARGER", "name": "iPhone 13 Charger Fit", "type": "charger_fit", "fitPrecision": "risky_fit", "confidenceScore": 0.4, "status": "active", "notes": "controlled_seed" }
+  ],
+  "deviceProfileLinks": [
+    { "deviceModelId": "seed-dm-a15", "deviceVariantId": null, "compatibilityProfileId": "seed-cp-a15-screen", "compatibilityType": "screen_fit", "confidenceScore": 0.95, "source": "controlled_seed" },
+    { "deviceModelId": "seed-dm-a15", "deviceVariantId": null, "compatibilityProfileId": "seed-cp-a15-case", "compatibilityType": "case_fit", "confidenceScore": 0.9, "source": "controlled_seed" },
+    { "deviceModelId": "seed-dm-a15", "deviceVariantId": null, "compatibilityProfileId": "seed-cp-a15-port", "compatibilityType": "repair_fit", "confidenceScore": 0.85, "source": "controlled_seed" },
+    { "deviceModelId": "seed-dm-a15-5g", "deviceVariantId": "seed-var-a155g-128", "compatibilityProfileId": "seed-cp-a155g-case", "compatibilityType": "case_fit", "confidenceScore": 0.75, "source": "controlled_seed" },
+    { "deviceModelId": "seed-dm-ip13", "deviceVariantId": null, "compatibilityProfileId": "seed-cp-ip13-screen", "compatibilityType": "screen_fit", "confidenceScore": 0.95, "source": "controlled_seed" },
+    { "deviceModelId": "seed-dm-ip13", "deviceVariantId": null, "compatibilityProfileId": "seed-cp-ip13-case", "compatibilityType": "case_fit", "confidenceScore": 0.9, "source": "controlled_seed" },
+    { "deviceModelId": "seed-dm-ip13", "deviceVariantId": null, "compatibilityProfileId": "seed-cp-ip13-cable", "compatibilityType": "cable_fit", "confidenceScore": 0.6, "source": "controlled_seed" },
+    { "deviceModelId": "seed-dm-ip13", "deviceVariantId": null, "compatibilityProfileId": "seed-cp-ip13-display", "compatibilityType": "repair_fit", "confidenceScore": 0.8, "source": "controlled_seed" },
+    { "deviceModelId": "seed-dm-ip13", "deviceVariantId": null, "compatibilityProfileId": "seed-cp-ip13-charger", "compatibilityType": "charger_fit", "confidenceScore": 0.4, "source": "controlled_seed" }
+  ],
+  "productProfileLinks": [
+    { "productId": "seed-prod-a15-glass", "compatibilityProfileId": "seed-cp-a15-screen", "relationType": "compatible", "confidenceScore": 0.95, "notes": "controlled_seed" },
+    { "productId": "seed-prod-a15-case", "compatibilityProfileId": "seed-cp-a15-case", "relationType": "recommended", "confidenceScore": 0.9, "notes": "controlled_seed" },
+    { "productId": "seed-prod-a15-port", "compatibilityProfileId": "seed-cp-a15-port", "relationType": "required", "confidenceScore": 0.85, "notes": "controlled_seed" },
+    { "productId": "seed-prod-a155g-case", "compatibilityProfileId": "seed-cp-a155g-case", "relationType": "compatible", "confidenceScore": 0.75, "notes": "controlled_seed" },
+    { "productId": "seed-prod-ip13-glass", "compatibilityProfileId": "seed-cp-ip13-screen", "relationType": "compatible", "confidenceScore": 0.95, "notes": "controlled_seed" },
+    { "productId": "seed-prod-ip13-case", "compatibilityProfileId": "seed-cp-ip13-case", "relationType": "recommended", "confidenceScore": 0.9, "notes": "controlled_seed" },
+    { "productId": "seed-prod-ip13-cable", "compatibilityProfileId": "seed-cp-ip13-cable", "relationType": "alternative", "confidenceScore": 0.6, "notes": "controlled_seed" },
+    { "productId": "seed-prod-ip13-display", "compatibilityProfileId": "seed-cp-ip13-display", "relationType": "required", "confidenceScore": 0.8, "notes": "controlled_seed" },
+    { "productId": "seed-prod-ip13-charger", "compatibilityProfileId": "seed-cp-ip13-charger", "relationType": "alternative", "confidenceScore": 0.4, "notes": "controlled_seed" },
+    { "productId": "seed-prod-ip13-badcase", "compatibilityProfileId": "seed-cp-ip13-case", "relationType": "incompatible", "confidenceScore": 0.2, "notes": "controlled_seed negative sample (must be excluded)" }
+  ],
+  "graphEdges": [
+    { "sourceProductId": "seed-prod-a15-case", "targetProductId": "seed-prod-a15-popsocket", "edgeType": "accessory_for", "confidence": 0.7, "weight": 1, "sourceKind": "rule", "approvalState": "approved", "status": "active" },
+    { "sourceProductId": "seed-prod-a15-case", "targetProductId": "seed-prod-a15-pending-grip", "edgeType": "recommended_with", "confidence": 0.5, "weight": 1, "sourceKind": "rule", "approvalState": "pending", "status": "active" }
+  ]
+}

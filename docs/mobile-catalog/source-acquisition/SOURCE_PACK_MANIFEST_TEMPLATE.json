@@ -1,0 +1,25 @@
+{
+  "source_pack_id": "sp_<org>_<category>_<date>",
+  "organization": "<real organization>",
+  "source_name": "<catalog name>",
+  "source_type": "SUPPLIER_PRODUCT_CATALOG",
+  "source_tier": "TIER_3_SUPPLIER_FITMENT_CLAIM",
+  "official_manufacturer": false,
+  "authorized_distributor": false,
+  "source_urls": [],
+  "local_files": [
+    "<file1>",
+    "<file2>"
+  ],
+  "brands": [],
+  "record_types": [
+    "SUPPLIER_FITMENT"
+  ],
+  "country_or_region": "eg",
+  "catalog_date": "YYYY-MM-DD",
+  "received_at": "YYYY-MM-DDTHH:MM:SSZ",
+  "license_or_usage_note": "<usage rights>",
+  "parser_adapter": "generic",
+  "confidence": "medium",
+  "notes": "Do not set official_manufacturer/authorized_distributor unless truly established. Marketplace data is never Tier 1/2."
+}

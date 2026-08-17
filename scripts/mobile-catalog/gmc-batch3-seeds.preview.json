@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "round": "GMC-2C-R1",
+    "purpose": "Locked official Samsung seed preview for Batch 3 (A35 5G + A25 5G) — identity resolution only, NO specs.",
+    "acceptance": "accepted=true requires: samsung.com host, HTTP 200, commercial identity (family slug in canonical + visible model code, never filename-only), network proven 5G, acceptable page role, and NO A15 contamination.",
+    "regionDecision": "Samsung Egypt DISCONTINUED the A35/A25 5G product pages (every Egypt product URL 302s to /all-smartphones/). Both models are resolved consistently in Levant (product + support both Levant) — no silent region-mixing.",
+    "a15Blocked": { "commercialName": "Galaxy A15 5G", "reason": "HIGH_IDENTITY_COLLISION_RISK_WITH_A15_4G", "state": "BLOCKED_PENDING_DEDICATED_IDENTITY_RESOLUTION" }
+  },
+  "galaxy-a35-5g": {
+    "commercialName": "Galaxy A35 5G",
+    "verifiedBaseModelCode": "SM-A356E",
+    "region": "Levant",
+    "networkGeneration": "5G",
+    "resolutionStatus": "resolved",
+    "product": { "url": "https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a35-5g-awesome-lemon-256gb-sm-a356ezyvmea/", "fullSku": "SM-A356EZYVMEA", "pageRole": "product_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "support": { "url": "https://www.samsung.com/levant/support/model/SM-A356EZYVMEA/", "fullSku": "SM-A356EZYVMEA", "pageRole": "support_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "readyForExtraction": true
+  },
+  "galaxy-a25-5g": {
+    "commercialName": "Galaxy A25 5G",
+    "verifiedBaseModelCode": "SM-A256E",
+    "region": "Levant",
+    "networkGeneration": "5G",
+    "resolutionStatus": "resolved",
+    "product": { "url": "https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a25-5g-blue-black-256gb-sm-a256ezkhmea/", "fullSku": "SM-A256EZKHMEA", "pageRole": "product_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "support": { "url": "https://www.samsung.com/levant/support/model/SM-A256EZKHMEA/", "fullSku": "SM-A256EZKHMEA", "pageRole": "support_page", "httpStatus": 200, "identityEvidence": ["canonical", "visible_text"] },
+    "readyForExtraction": true
+  }
+}

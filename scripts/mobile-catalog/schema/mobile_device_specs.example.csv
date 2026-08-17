@@ -1,0 +1,4 @@
+spec_id,device_id,variant_id,field_key,raw_value,normalized_value,unit,semantic_group,value_type,source_id,evidence_id,source_tier,confidence_state,conflict_state,verified_at,notes
+spec_EXAMPLE0001,dev_EXAMPLE00000001,,battery_mah,5000 mAh,5000,mAh,battery_charging,number,src_EXAMPLE01,ev_EXAMPLE01,T0,review_required,none,,EXAMPLE FIXTURE — not collected evidence; illustrates long-format only
+spec_EXAMPLE0002,dev_EXAMPLE00000001,,connector_type,USB Type-C,usb_c,,battery_charging,enum,src_EXAMPLE01,ev_EXAMPLE02,T0,review_required,none,,EXAMPLE FIXTURE — not collected evidence
+spec_EXAMPLE0003,dev_EXAMPLE00000001,,device_maximum_charging_wattage,25W (device),25,W,device_maximum_charging_wattage,number,src_EXAMPLE01,ev_EXAMPLE03,T0,review_required,none,,EXAMPLE FIXTURE — device-qualified wattage; a bare 25W would be ambiguous

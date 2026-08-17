@@ -1,0 +1,22 @@
+Email subject-line options — drafts only, nothing sent automatically.
+
+=== English ===
+1. Requesting your product catalog export for compatibility cataloging
+2. Your model/template database — data-sharing request from DAMAN POS
+3. Display-module catalog export request (compatible models + connector data)
+4. Case / protector fitment list — catalog export request
+5. Authorized device / model-code reference — data request
+6. Partnering on a device–part compatibility catalog (your catalog, as-is)
+
+=== العربية ===
+1. طلب تصدير كتالوج منتجاتكم لأغراض فهرسة التوافق
+2. قاعدة الموديلات/القوالب لديكم — طلب مشاركة بيانات من DAMAN POS
+3. طلب تصدير كتالوج وحدات الشاشة (الموديلات المتوافقة + بيانات الموصّل)
+4. قائمة توافق الجرابات/الواقيات — طلب تصدير الكتالوج
+5. مرجع الأجهزة/أكواد الموديلات المعتمد — طلب بيانات
+6. تعاون على كتالوج توافق الأجهزة والقطع (كتالوجكم كما هو)
+
+Notes for the operator:
+- Keep it specific to the source category; avoid generic mass-mail phrasing.
+- Never promise resale or exclusivity; state source attribution + data-usage notice.
+- One draft, one recipient, sent manually after adding a publicly-sourced contact.

@@ -1,0 +1,4 @@
+[
+  { "Type": "cable", "Brand": "Samsung", "Model": "Galaxy A15", "Connector": "lightning", "Notes": "conflicting connector claim (should stay candidate/needs_review)", "SKU": "DEL-1" },
+  { "Type": "charger", "Brand": "Samsung", "Model": "Galaxy A15", "Wattage": 15, "Notes": "lower wattage claim", "SKU": "DEL-2" }
+]
